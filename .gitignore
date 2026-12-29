@@ -166,3 +166,8 @@ car_detection/models/yolo/yolov3.weights
 api_keys.env
 text_to_speech/api_keys.ini
 credentials.json
+
+# Local credentials
+.env
+.env.local
+.env.*.local
