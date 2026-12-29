@@ -1,3 +1,4 @@
+import os
 from groq import Groq
 from wake_words import detect_wake_word, transcribe_audio, record_until_pause
 import asyncio
@@ -5,7 +6,7 @@ import dotenv
 
 async def question_mode(transcript):
     dotenv.load_dotenv()
-    groq = Groq(api_key='') # add key
+    groq = Groq(api_key=os.environ["GROQ_API_KEY"])
     print(transcript)
     chat_completion = groq.chat.completions.create(
         messages=[
